@@ -1,4 +1,4 @@
-# Python缓存
+# Python
 __pycache__/
 *.pyc
 
@@ -8,9 +8,14 @@ __pycache__/
 # 环境变量
 .env
 
-# PyCharm配置
+# PyCharm
 .idea/
 
-# 索引数据
+# 用户上传数据
+data/uploads/
+
+# 解压仓库
+data/repos/
+
+# 索引文件
 data/indexes/*.json
-!data/indexes/demo.json
